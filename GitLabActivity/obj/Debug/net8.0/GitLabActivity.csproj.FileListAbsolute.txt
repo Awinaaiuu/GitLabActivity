@@ -1,0 +1,14 @@
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\bin\Debug\net8.0\GitLabActivity.exe
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\bin\Debug\net8.0\GitLabActivity.deps.json
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\bin\Debug\net8.0\GitLabActivity.runtimeconfig.json
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\bin\Debug\net8.0\GitLabActivity.dll
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\bin\Debug\net8.0\GitLabActivity.pdb
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\GitLabActivity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\GitLabActivity.AssemblyInfoInputs.cache
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\GitLabActivity.AssemblyInfo.cs
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\GitLabActivity.csproj.CoreCompileInputs.cache
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\GitLabActivity.dll
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\refint\GitLabActivity.dll
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\GitLabActivity.pdb
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\GitLabActivity.genruntimeconfig.cache
+C:\Users\1\Downloads\GitLabActivity\GitLabActivity\obj\Debug\net8.0\ref\GitLabActivity.dll
